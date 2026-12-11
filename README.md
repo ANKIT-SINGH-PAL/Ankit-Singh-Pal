@@ -73,7 +73,7 @@ I have the legal right to work in the UK (no sponsorship required) and I'm avail
 
 ## 📫 Connect With Me
 
-[![LinkedIn](https://www.linkedin.com/in/ankit-singh-pal-38b570221/)
+[![LinkedIn](https://www.linkedin.com/in/ankit-singh-pal/)
 
 ---
 
